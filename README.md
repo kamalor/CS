@@ -1,2 +1,2 @@
 # CS
-[Модульна контрольна №1](https://github.com/kamalor/CS/tree/Module1)
+[Module1](https://github.com/kamalor/CS/tree/Module1)
